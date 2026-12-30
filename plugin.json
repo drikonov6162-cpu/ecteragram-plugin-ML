@@ -1,0 +1,10 @@
+{
+  "id": "com.content.fakenft.gifts",
+  "name": "FakeNFT Gifts",
+  "version": "1.0.0",
+  "author": "Content Lab",
+  "description": "Визуальные FakeNFT-подарки через меню профиля (⋮) для контента.",
+  "entry": "index.js",
+  "styles": "styles.css",
+  "allowUnknownSources": true
+}
