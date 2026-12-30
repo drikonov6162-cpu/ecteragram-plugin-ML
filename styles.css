@@ -1,0 +1,184 @@
+.fakenft-menu-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 10px 14px;
+  background: transparent;
+  border: 0;
+  color: inherit;
+  font-size: 14px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.fakenft-menu-item:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.fakenft-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.65);
+  backdrop-filter: blur(4px);
+}
+
+.fakenft-sheet {
+  width: 390px;
+  max-width: 92vw;
+  padding: 16px;
+  border-radius: 18px;
+  background: #1c242f;
+  color: #ffffff;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+}
+
+.fakenft-sheet-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-weight: 600;
+  font-size: 15px;
+  margin-bottom: 14px;
+}
+
+.fakenft-close-btn {
+  border: 0;
+  background: transparent;
+  color: #9aa7b6;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.fakenft-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.fakenft-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  padding: 10px 6px;
+  border-radius: 14px;
+  border: 2px solid transparent;
+  color: #fff;
+  cursor: pointer;
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+
+.fakenft-card.is-selected {
+  border-color: #ffffff;
+  transform: scale(1.03);
+}
+
+.fakenft-edition {
+  font-size: 10px;
+  opacity: 0.9;
+}
+
+.fakenft-icon {
+  font-size: 28px;
+  line-height: 1.1;
+}
+
+.fakenft-title {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.fakenft-rarity {
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 999px;
+}
+
+.fakenft-input {
+  width: 100%;
+  box-sizing: border-box;
+  margin-bottom: 8px;
+  padding: 9px 12px;
+  border-radius: 10px;
+  border: 1px solid #2d3948;
+  background: #121821;
+  color: #ffffff;
+  font-size: 13px;
+}
+
+.fakenft-submit-btn {
+  width: 100%;
+  padding: 11px;
+  border: 0;
+  border-radius: 12px;
+  background: #3390ec;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.fakenft-bubble {
+  max-width: 245px;
+  padding: 14px;
+  border-radius: 18px;
+  color: #ffffff;
+  text-align: center;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+}
+
+.fakenft-bubble-top {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  font-weight: 600;
+  opacity: 0.92;
+  margin-bottom: 6px;
+}
+
+.fakenft-bubble-icon {
+  font-size: 42px;
+  margin: 4px 0 8px;
+}
+
+.fakenft-bubble-title {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.fakenft-bubble-to {
+  font-size: 12px;
+  opacity: 0.9;
+  margin-top: 4px;
+}
+
+.fakenft-bubble-note {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+  font-size: 12px;
+  font-style: italic;
+}
+
+.fakenft-pop {
+  animation: fakenftPopIn 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes fakenftPopIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.75) translateY(12px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
